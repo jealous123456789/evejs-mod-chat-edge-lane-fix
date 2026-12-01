@@ -5,7 +5,7 @@
     "name": "普罗旺斯煎饼果子"
   },
   "category": "工具",
-  "changelog": "适配261125.3及261126.2服务端",
+  "changelog": "适配261130.2服务端",
   "conflicts": [],
   "delisted": false,
   "description": "服务端与客户端的聊天通道会在某些情况下会半死，比如安装某些特定mod实现功能等，这个mod用于修复此bug",
@@ -14,14 +14,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.2/chat-edge-lane-fix-1.0.2.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.3/chat-edge-lane-fix-1.0.3.zip"
     }
   ],
   "evejsVersions": [
     "261108.x",
     "261115.x",
     "261125.x",
-    "261126.x"
+    "261126.x",
+    "261130.x"
   ],
   "featured": false,
   "highlights": [
@@ -34,19 +35,19 @@
   ],
   "history": [],
   "id": "chat-edge-lane-fix",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "readme": [
     "客户端聊天连接偶尔会半死，比如 Alt-Tab、打开货舱/机库/牵引货柜、重登或网络抖动。服务器还在给它发消息并一直等确认，等待名额被占满后，聊天、斜杠命令和库存操作会一起卡几分钟。",
     "本模组给每条聊天消息最多等 5 秒，超时就断开卡住的连接，让后面的消息和指令继续。不改变聊天内容、游戏数据、物品和挖矿产出，可随时停用。"
   ],
   "repo": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix",
   "requiresRestart": true,
-  "sha256": "8f2223ed4dde8d2e53d0f7f7a30e4736f231e1cda52e16374ab3aeb968f6a84d",
-  "sizeBytes": 15388,
+  "sha256": "5823bfb087f9063b9c2b64cb6506f48456cf84d5f18cbb79bf483a0075951802",
+  "sizeBytes": 18803,
   "tags": [
     "聊天",
     "修复",
     "服务器"
   ],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
